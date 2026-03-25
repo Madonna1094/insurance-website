@@ -307,35 +307,42 @@
             <p>Fill out the form and we’ll get back to you with the next steps.</p>
           </div>
 
-          <form class="contact-form" name="quote-request" method="POST" data-netlify="true">
+          <form class="contact-form" name="quote-request" method="POST" data-netlify="true" action="thank-you.html">
             <input type="hidden" name="form-name" value="quote-request" />
+
             <div class="field-grid">
-              <label>
-                Full Name
-                <input type="text" name="full-name" placeholder="Enter your name" required />
-              </label>
-              <label>
-                Email Address
-                <input type="email" name="email" placeholder="Enter your email" required />
-              </label>
-              <label>
-                Phone Number
-                <input type="tel" name="phone" placeholder="Enter your phone number" />
-              </label>
-              <label>
-                Insurance Type
-                <select name="insurance-type">
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full-name" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" />
+              </div>
+
+              <div class="form-group">
+                <label for="insurance-type">Insurance Type</label>
+                <select id="insurance-type" name="insurance-type">
                   <option>Life Insurance</option>
                   <option>Health Insurance</option>
                   <option>Critical Illness</option>
                   <option>Disability Insurance</option>
                 </select>
-              </label>
+              </div>
             </div>
-            <label>
-              Message
-              <textarea name="message" rows="5" placeholder="Tell us what kind of coverage you need"></textarea>
-            </label>
+
+            <div class="form-group full-width">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5"
+                placeholder="Tell us what kind of coverage you need"></textarea>
+            </div>
+
             <button type="submit" class="btn btn-primary submit-btn">Submit Request</button>
           </form>
         </div>
@@ -370,7 +377,7 @@
         <h4>Contact</h4>
         <p>Calgary, Alberta</p>
         <p>info@horizoninsurance.ca</p>
-      </div>a
+      </div>
     </div>
   </footer>
 
