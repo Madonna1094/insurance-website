@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunrise Insurance Advisors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">
+        <img src="images/logo.png" alt="Sunrise Insurance Advisors logo" class="brand-logo" />
+        <div>
+          <span class="brand-name">Horizon Insurance</span>
+          <span class="brand-sub">Trusted coverage in Canada</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">PERSONALIZED INSURANCE SUPPORT</p>
+          <h1>Secure your future with confidence.</h1>
+          <p class="hero-text">
+            Compare coverage options, estimate your premium, and request a quote with help from a trusted independent
+            insurance advisor in Canada.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary">Calculate Premium</a>
+            <a href="#contact" class="btn btn-secondary">Talk to an Agent</a>
+          </div>
+          <div class="hero-badges">
+            <span>Life</span>
+            <span>Health</span>
+            <span>Critical Illness</span>
+            <span>Disability</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero-family.jpg" alt="Family sitting together using a tablet" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-preview" id="services">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">OUR SERVICES</p>
+          <h2>Protect what matters most</h2>
+          <p>Comprehensive insurance solutions designed to safeguard your health, income, and peace of mind through
+            life’s uncertainties.</p>
+        </div>
+
+        <div class="card-grid four">
+          <article class="info-card">
+            <div class="icon-box">❤</div>
+            <h3>Life Insurance</h3>
+            <p>Secure your family’s financial future with comprehensive life insurance coverage.</p>
+            <ul class="service-list">
+              <li>Financial protection for loved ones</li>
+              <li>Flexible coverage options</li>
+              <li>Tax-efficient benefits</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More</a>
+          </article>
+          <article class="info-card">
+            <div class="icon-box">✚</div>
+            <h3>Health Insurance</h3>
+            <p>Comprehensive healthcare coverage for you and your family’s medical needs.</p>
+            <ul class="service-list">
+              <li>Nationwide provider network</li>
+              <li>Preventive care coverage</li>
+              <li>Prescription drug benefits</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More</a>
+          </article>
+          <article class="info-card">
+            <div class="icon-box">🛡</div>
+            <h3>Critical Illness</h3>
+            <p>Financial protection against serious health conditions and their impact.</p>
+            <ul class="service-list">
+              <li>Lump sum payment on diagnosis</li>
+              <li>Coverage for major illnesses</li>
+              <li>No restrictions on fund use</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More</a>
+          </article>
+          <article class="info-card">
+            <div class="icon-box">♿</div>
+            <h3>Disability Insurance</h3>
+            <p>Income protection when illness or injury prevents you from working.</p>
+            <ul class="service-list">
+              <li>Monthly income replacement</li>
+              <li>Short- and long-term options</li>
+              <li>Maintain your lifestyle</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculator">
+      <div class="container calculator-grid">
+        <div class="calculator-copy">
+          <p class="eyebrow light">FAST PREMIUM ESTIMATE</p>
+          <h2>Estimate your premium in seconds</h2>
+          <p>
+            Use this simple calculator for a quick estimate. Final pricing may vary based on underwriting, location, and
+            policy details.
+          </p>
+          <ul class="check-list">
+            <li>Choose insurance type</li>
+            <li>Adjust coverage and deductible</li>
+            <li>See instant monthly estimate</li>
+          </ul>
+        </div>
+
+        <div class="calc-card">
+          <h3>Insurance Calculator</h3>
+          <form id="calculatorForm" class="calc-form">
+            <label>
+              Insurance Type
+              <select id="insuranceType">
+                <option value="life">Life Insurance</option>
+                <option value="health">Health Insurance</option>
+                <option value="critical">Critical Illness</option>
+                <option value="disability">Disability Insurance</option>
+              </select>
+            </label>
+
+            <label>
+              Age
+              <input type="number" id="age" min="18" max="90" value="30" />
+            </label>
+
+            <label>
+              Coverage Amount
+              <select id="coverage">
+                <option value="basic">Basic</option>
+                <option value="standard" selected>Standard</option>
+                <option value="premium">Premium</option>
+              </select>
+            </label>
+
+            <label>
+              Deductible
+              <select id="deductible">
+                <option value="500">$500</option>
+                <option value="1000" selected>$1,000</option>
+                <option value="1500">$1,500</option>
+              </select>
+            </label>
+
+            <button type="submit" class="btn btn-accent full">Calculate Estimate</button>
+          </form>
+
+          <div class="result-box" id="resultBox">
+            <p class="result-label">Estimated Monthly Premium</p>
+            <h4 id="monthlyResult">$128</h4>
+            <p id="yearlyResult">Approx. $1,536 yearly</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust-section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">WHY CLIENTS CHOOSE US</p>
+          <h2>Trusted by households and businesses</h2>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>500+</h3>
+            <p>Clients supported</p>
+          </div>
+          <div class="stat-card">
+            <h3>10+</h3>
+            <p>Years of guidance</p>
+          </div>
+          <div class="stat-card">
+            <h3>4</h3>
+            <p>Coverage solutions</p>
+          </div>
+          <div class="stat-card">
+            <h3>100%</h3>
+            <p>Focused on support</p>
+          </div>
+        </div>
+
+        <div class="card-grid three testimonials">
+          <article class="review-card">
+            <span class="stars">★★★★★</span>
+            <p>“The process was simple and professional. I understood my options clearly.”</p>
+            <strong>— Sarah T.</strong>
+          </article>
+          <article class="review-card">
+            <span class="stars">★★★★★</span>
+            <p>“Quick quote help and great communication. The calculator made it easy to start.”</p>
+            <strong>— Daniel M.</strong>
+          </article>
+          <article class="review-card">
+            <span class="stars">★★★★★</span>
+            <p>“Helpful advice for both home and auto coverage. Very friendly experience.”</p>
+            <strong>— Priya K.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT US</p>
+          <h2>Your trusted independent insurance advisor in Canada</h2>
+          <p>
+            We help individuals, families, and business owners understand their options and choose practical insurance
+            coverage with confidence.
+          </p>
+          <p>
+            Our approach is clear, supportive, and tailored to your real needs — no confusing language, just dependable
+            guidance.
+          </p>
+        </div>
+        <div class="about-points">
+          <div class="mini-card">
+            <h3>Personalized recommendations</h3>
+            <p>Coverage suggestions aligned with your goals and stage of life.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Simple and transparent process</h3>
+            <p>Clear explanations, fast responses, and guidance at every step.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Support from quote to policy</h3>
+            <p>We stay involved from the first estimate to final coverage decisions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="container narrow">
+        <div class="section-heading center">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>How accurate is the premium calculator?</summary>
+            <p>The calculator gives a quick estimate. Your final quote may change depending on underwriting and policy
+              details.</p>
+          </details>
+          <details>
+            <summary>What documents do I need for a quote?</summary>
+            <p>Usually your contact details, the coverage type you are interested in, and any current insurance or
+              health-related information that may affect your quote.</p>
+          </details>
+          <details>
+            <summary>What types of insurance do you offer?</summary>
+            <p>We provide Life Insurance, Health Insurance, Critical Illness coverage, and Disability Insurance
+              solutions.</p>
+          </details>
+          <details>
+            <summary>Can I request help even if I already have a policy?</summary>
+            <p>Yes. We can help review your current situation and discuss alternative coverage options.</p>
+          </details>
+          <details>
+            <summary>How long does it take to get a quote response?</summary>
+            <p>Most inquiries can be reviewed quickly, depending on the details provided and policy complexity.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="eyebrow">GET A QUOTE</p>
+            <h2>Ready to get covered?</h2>
+            <p>Fill out the form and we’ll get back to you with the next steps.</p>
+          </div>
+
+          <form class="contact-form" name="quote-request" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="quote-request" />
+            <div class="field-grid">
+              <label>
+                Full Name
+                <input type="text" name="full-name" placeholder="Enter your name" required />
+              </label>
+              <label>
+                Email Address
+                <input type="email" name="email" placeholder="Enter your email" required />
+              </label>
+              <label>
+                Phone Number
+                <input type="tel" name="phone" placeholder="Enter your phone number" />
+              </label>
+              <label>
+                Insurance Type
+                <select name="insurance-type">
+                  <option>Life Insurance</option>
+                  <option>Health Insurance</option>
+                  <option>Critical Illness</option>
+                  <option>Disability Insurance</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Message
+              <textarea name="message" rows="5" placeholder="Tell us what kind of coverage you need"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary submit-btn">Submit Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <img src="images/logo.png" alt="Horizon Insurance Advisors logo" class="brand-logo" />
+          <div>
+            <span class="brand-name">Horizon Insurance</span>
+            <span class="brand-sub">Confidence starts here</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">Calculator</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Calgary, Alberta</p>
+        <p>info@horizoninsurance.ca</p>
+      </div>a
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
